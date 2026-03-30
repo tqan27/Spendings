@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Spendings.Application/Spendings.Application.csproj" Id="1e7f37de-acf2-484e-8b44-042283b66723" />
+  <Project Path="Spendings.Domain/Spendings.Domain.csproj" Id="f69fbd46-35e2-4df3-b5e2-8947242f07ff" />
+  <Project Path="Spendings.Infrastructure/Spendings.Infrastructure.csproj" Id="df8ad9bd-1a46-4960-a6bd-2535b299d956" />
+  <Project Path="Spendings/Spendings.Api.csproj" />
+</Solution>

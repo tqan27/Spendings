@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<ProjectReference Include="..\Spendings.Domain\Spendings.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\Accounts\Commands\GetAllAccount\" />
+    <Folder Include="Features\Accounts\Queries\" />
+    <Folder Include="Features\Categories\Commands\GetAllCategories\" />
+    <Folder Include="Features\Categories\Queries\" />
+    <Folder Include="Features\Transfers\Commands\UpdateTransfers\" />
+    <Folder Include="Features\Transfers\Commands\DeleteTransfers\" />
+    <Folder Include="Features\Transfers\Queries\GetAllTransfers\" />
+    <Folder Include="Features\Transfers\Queries\GetAllTransfersById\" />
+  </ItemGroup>
+
+</Project>
